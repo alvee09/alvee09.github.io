@@ -4,91 +4,93 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alvee Rahman, senior data engineer</title>
-<meta name="claude:search" content="Portfolio website for Alvee Rahman, a senior data engineer in Sydney. Three metal medals on burgundy velvet can be clicked to follow a sample record from bronze to silver to gold. Below are work, career history, tools, side projects and contact links.">
+<meta name="claude:search" content="Portfolio website for Alvee Rahman, a senior data engineer in Sydney. White, charcoal, black and blue. Three metal discs can be clicked to follow a sample record from raw to ready. Below are work, a career timeline, tools, side projects and contact links.">
 <meta name="description" content="Alvee Rahman is a senior data engineer in Sydney, building data platforms on Databricks, Microsoft Fabric and dbt.">
 <meta property="og:title" content="Alvee Rahman, senior data engineer">
 <meta property="og:description" content="Data platforms on Databricks, Microsoft Fabric and dbt.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e9b53a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%236b1230' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231450f5'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gloock&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
-:root{color-scheme:light;--velvet:#4a0c22;--deep:#2f0615;--rose:#fbf3f5;--silver:#cdd2d8;--gold:#ecb93f;--bronze:#8f4c22;--ink:#2f0615}
+:root{color-scheme:light;--black:#0b0c0e;--char:#2a2e35;--white:#fff;--mist:#eef1f6;--steel:#d3dae5;--blue:#1450f5;--ink:#14161a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--deep);color:var(--rose);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
-h1,h2,h3,.big{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
-h2{font-size:clamp(34px,5vw,60px)}h3{font-size:clamp(25px,2.6vw,34px)}
+h1,h2,h3,.big{font-weight:750;font-stretch:112%;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(34px,4.8vw,58px)}h3{font-size:clamp(22px,2.2vw,29px)}
 a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
 .wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:5px;border-radius:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:5px;border-radius:4px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.hero{position:relative;background:radial-gradient(90% 70% at 50% 62%,#7d1a3c 0,var(--velvet) 48%,var(--deep) 100%);overflow:hidden}
+.hero{position:relative;background:linear-gradient(#fff 35%,var(--mist));overflow:hidden}
 nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);padding-block:14px}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
-nav a:first-child{font:400 26px Gloock,Georgia,serif;margin-right:auto}
+nav a:first-child{font-size:21px;font-weight:750;font-stretch:112%;letter-spacing:-.02em;margin-right:auto}
 .intro{text-align:center;padding-block:clamp(20px,4vw,48px) 12px}
-h1{font-size:clamp(38px,6vw,76px);max-width:15ch;margin:auto}
-.intro p{max-width:56ch;margin:20px auto 0;font-size:18px;color:#f2d9e0}
+h1{font-size:clamp(36px,5.6vw,72px);max-width:15ch;margin:auto}
+.intro p{max-width:56ch;margin:20px auto 0;font-size:18px;color:#444b56}
 .stage{position:relative;padding-block:28px 20px}
 #flow{position:absolute;inset:0;width:100%;height:100%}
 .medals{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,4vw,64px);max-width:1040px;margin:auto;padding-inline:clamp(14px,4vw,40px)}
-.medal{appearance:none;border:0;background:none;color:inherit;padding:0;cursor:pointer;font:400 clamp(22px,3vw,36px) Gloock,Georgia,serif;border-radius:24px}
+.medal{appearance:none;border:0;background:none;color:inherit;padding:0;cursor:pointer;font:750 clamp(20px,2.7vw,32px) Archivo,system-ui,sans-serif;font-stretch:112%;letter-spacing:-.02em;border-radius:24px}
 .disc{display:block;position:relative;aspect-ratio:1;border-radius:50%;margin-bottom:16px;transform:scale(.84);transition:transform .45s cubic-bezier(.2,.9,.3,1.2);
 background:conic-gradient(from var(--a,20deg),var(--d),var(--l) 9%,var(--m) 17%,var(--d) 28%,var(--l) 39%,var(--m) 48%,var(--d) 57%,var(--l) 67%,var(--m) 78%,var(--l) 88%,var(--d));
-box-shadow:0 30px 44px -14px #17020acc,0 6px 10px #17020a88,inset 0 2px 2px #ffffffa0,inset 0 -3px 4px #00000060}
+box-shadow:0 34px 44px -16px #14234f80,0 6px 10px #14234f40,inset 0 2px 2px #ffffffa0,inset 0 -3px 4px #00000060}
 .disc::before{content:"";position:absolute;inset:6%;border-radius:50%;box-shadow:inset 0 3px 7px #00000085,0 1px 1px #ffffff90;background:conic-gradient(from calc(var(--a,20deg)*-1 + 70deg),var(--m),var(--l) 14%,var(--m) 27%,var(--d) 40%,var(--m) 52%,var(--l) 64%,var(--m) 76%,var(--d) 90%,var(--m))}
 .disc::after{content:"";position:absolute;inset:24%;border-radius:50%;background:radial-gradient(circle at 35% 28%,var(--l),var(--m) 62%,var(--d));box-shadow:0 2px 5px #0000006b,inset 0 1px 1px #ffffffb0}
 .disc svg{position:absolute;inset:0;z-index:1;width:100%;height:100%;overflow:visible}
-.disc text{font:400 13.5px Gloock,Georgia,serif;letter-spacing:.06em;fill:var(--e);filter:drop-shadow(0 .8px 0 #ffffff85)}
+.disc text{font:650 12.5px Archivo,sans-serif;letter-spacing:.05em;fill:var(--e);filter:drop-shadow(0 .8px 0 #ffffff85)}
 .disc g{fill:var(--e);filter:drop-shadow(0 .9px 0 #ffffff9c)}
 .medal:hover .disc{transform:scale(.89)}.medal[aria-selected=true] .disc{transform:scale(1)}
-.medal b{font-weight:400;padding-bottom:4px;border-bottom:3px solid transparent}.medal[aria-selected=true] b{border-color:currentColor}
-.br{--d:#6d3413;--m:#b06a38;--l:#f0b98c;--e:#401a05}.si{--d:#7f8790;--m:#bcc3ca;--l:#fff;--e:#30373f}.go{--d:#a56d0c;--m:#e2aa2f;--l:#fff0b4;--e:#573200}
+.medal b{font-weight:inherit;padding-bottom:4px;border-bottom:3px solid transparent}.medal[aria-selected=true] b{border-color:currentColor}
+.br{--d:#0b0c0e;--m:#363c45;--l:#99a3b1;--e:#f3f6fb}.si{--d:#8b94a1;--m:#c8cfd9;--l:#fff;--e:#262b33}.go{--d:#0a2fb0;--m:#1c5bff;--l:#a8c8ff;--e:#fff}
 .panels{max-width:760px;margin:20px auto 0;padding:0 18px 56px;position:relative}
 .panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px 40px;align-items:center;min-height:190px}
 .panel[hidden]{display:none}
 .panel>p{font-size:20px;line-height:1.45}
 .raw{overflow-wrap:anywhere;line-height:1.75}
-.panel dl{display:grid;grid-template-columns:auto minmax(0,1fr)}.panel dt,.panel dd{padding-block:7px;border-bottom:1px solid #ffffff38}.panel dd{text-align:right;font-weight:600}
-.bars{display:grid;gap:12px}.bars li{display:grid;grid-template-columns:64px minmax(0,1fr) 28px;gap:12px;align-items:center}.bars i{height:26px;background:linear-gradient(#ffe695,#e2aa2f 45%,#b97d14);border-radius:3px;transform-origin:left;animation:grow .7s cubic-bezier(.2,.8,.2,1)}.bars b{text-align:right}
+.panel dl{display:grid;grid-template-columns:auto minmax(0,1fr)}.panel dt,.panel dd{padding-block:7px;border-bottom:1px solid #14161a30}.panel dd{text-align:right;font-weight:600}
+.bars{display:grid;gap:12px}.bars li{display:grid;grid-template-columns:64px minmax(0,1fr) 28px;gap:12px;align-items:center}.bars i{height:26px;background:var(--blue);border-radius:3px;transform-origin:left;animation:grow .7s cubic-bezier(.2,.8,.2,1)}.bars b{text-align:right}
 @keyframes grow{from{transform:scaleX(0)}}
-.note{text-align:center;font-size:14px;color:#e3bcc8;margin-top:22px}
-@media(max-width:640px){nav{gap:14px}nav a{font-size:15px}nav a:first-child{font-size:21px}nav .wide{display:none}.panel{grid-template-columns:minmax(0,1fr);align-content:start;min-height:270px}.panel>p{font-size:18px}.disc text{display:none}}
+.note{text-align:center;font-size:14px;color:#5a6270;margin-top:22px}
+@media(max-width:640px){nav{gap:14px}nav a{font-size:15px}nav a:first-child{font-size:18px}nav .wide{display:none}.panel{grid-template-columns:minmax(0,1fr);align-content:start;min-height:270px}.panel>p{font-size:18px}.disc text{display:none}}
+.br .disc text,.br .disc g,.go .disc text,.go .disc g{filter:drop-shadow(0 -.8px 0 #00000080)}
+.medal[aria-selected=true]{color:var(--blue)}
 </style>
 <header class="hero" id="top">
-<nav class="wrap" aria-label="Main"><a href="#top">Alvee Rahman</a><a href="#work">Work</a><a href="#career">Career</a><a class="wide" href="#tools">Tools</a><a class="wide" href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<nav class="wrap" aria-label="Main"><a href="#top">Alvee Rahman</a><a href="#work">Work</a><a href="#career">Timeline</a><a class="wide" href="#tools">Tools</a><a class="wide" href="#projects">Projects</a><a href="#contact">Contact</a></nav>
 <div class="wrap intro">
 <h1>Raw data in, reports people trust out</h1>
 <p>I’m Alvee Rahman, a senior data engineer in Sydney. I lead a team of three at Flick Anticimex, working mostly in Databricks, Microsoft Fabric and dbt.</p>
 </div>
 <div class="stage"><canvas id="flow" aria-hidden="true"></canvas>
 <div class="medals" role="tablist" aria-label="Follow one record through the three layers">
-<button class="medal br" role="tab" id="t0" aria-controls="p0" aria-selected="true"><span class="disc"><svg viewBox="0 0 200 200" aria-hidden="true"><path id="arc" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0" fill="none"/><text><textPath href="#arc" startOffset="25%" text-anchor="middle">Kept as it arrived</textPath></text><g><rect x="74" y="80" width="17" height="8" rx="1" transform="rotate(-24 82 84)"/><rect x="99" y="73" width="24" height="8" rx="1" transform="rotate(14 111 77)"/><rect x="83" y="99" width="28" height="8" rx="1" transform="rotate(-9 97 103)"/><rect x="117" y="95" width="12" height="8" rx="1" transform="rotate(38 123 99)"/><rect x="73" y="116" width="13" height="8" rx="1" transform="rotate(30 79 120)"/><rect x="99" y="118" width="22" height="8" rx="1" transform="rotate(-18 110 122)"/></g></svg></span><b>Bronze</b></button>
-<button class="medal si" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><span class="disc"><svg viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#arc" startOffset="25%" text-anchor="middle">Cleaned and tested</textPath></text><g><rect x="73" y="76" width="54" height="9" rx="1"/><rect x="73" y="91" width="15" height="8" rx="1"/><rect x="92" y="91" width="35" height="8" rx="1"/><rect x="73" y="104" width="15" height="8" rx="1"/><rect x="92" y="104" width="35" height="8" rx="1"/><rect x="73" y="117" width="15" height="8" rx="1"/><rect x="92" y="117" width="35" height="8" rx="1"/></g></svg></span><b>Silver</b></button>
-<button class="medal go" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="disc"><svg viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#arc" startOffset="25%" text-anchor="middle">Ready to answer</textPath></text><g><rect x="75" y="104" width="11" height="20" rx="1"/><rect x="90" y="92" width="11" height="32" rx="1"/><rect x="105" y="82" width="11" height="42" rx="1"/><rect x="120" y="72" width="11" height="52" rx="1"/></g></svg></span><b>Gold</b></button>
+<button class="medal br" role="tab" id="t0" aria-controls="p0" aria-selected="true"><span class="disc"><svg viewBox="0 0 200 200" aria-hidden="true"><path id="arc" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0" fill="none"/><text><textPath href="#arc" startOffset="25%" text-anchor="middle">Kept as it arrived</textPath></text><g><rect x="74" y="80" width="17" height="8" rx="1" transform="rotate(-24 82 84)"/><rect x="99" y="73" width="24" height="8" rx="1" transform="rotate(14 111 77)"/><rect x="83" y="99" width="28" height="8" rx="1" transform="rotate(-9 97 103)"/><rect x="117" y="95" width="12" height="8" rx="1" transform="rotate(38 123 99)"/><rect x="73" y="116" width="13" height="8" rx="1" transform="rotate(30 79 120)"/><rect x="99" y="118" width="22" height="8" rx="1" transform="rotate(-18 110 122)"/></g></svg></span><b>Raw</b></button>
+<button class="medal si" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><span class="disc"><svg viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#arc" startOffset="25%" text-anchor="middle">Cleaned and tested</textPath></text><g><rect x="73" y="76" width="54" height="9" rx="1"/><rect x="73" y="91" width="15" height="8" rx="1"/><rect x="92" y="91" width="35" height="8" rx="1"/><rect x="73" y="104" width="15" height="8" rx="1"/><rect x="92" y="104" width="35" height="8" rx="1"/><rect x="73" y="117" width="15" height="8" rx="1"/><rect x="92" y="117" width="35" height="8" rx="1"/></g></svg></span><b>Clean</b></button>
+<button class="medal go" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="disc"><svg viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#arc" startOffset="25%" text-anchor="middle">Ready to answer</textPath></text><g><rect x="75" y="104" width="11" height="20" rx="1"/><rect x="90" y="92" width="11" height="32" rx="1"/><rect x="105" y="82" width="11" height="42" rx="1"/><rect x="120" y="72" width="11" height="52" rx="1"/></g></svg></span><b>Ready</b></button>
 </div></div>
 <div class="panels">
-<div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><p>A tender notice lands with stray spaces, a local date format and a missing field. I keep it exactly as sent.</p><p class="raw">{"title": "&nbsp; Road repair,sylhet ", "closes": "30/1/27", "value": "BDT 4,50,000", "dept": null}</p></div>
-<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><p>The same notice, split into proper fields, given real types and checked by tests.</p><dl><dt>Title</dt><dd>Road repair</dd><dt>District</dt><dd>Sylhet</dd><dt>Closes</dt><dd>2027-01-30</dd><dt>Value (BDT)</dt><dd>450,000</dd></dl></div>
-<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2"><p>Now it can answer a question: where are the open tenders?</p><ul class="bars"><li>Dhaka<i style="width:100%"></i><b>31</b></li><li>Sylhet<i style="width:39%"></i><b>12</b></li><li>Khulna<i style="width:29%"></i><b>9</b></li></ul></div>
-<p class="note">Sample data. Pick a medal to follow the record.</p>
+<div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><p>A tender notice lands with stray spaces, a local date format and a missing field. The bronze layer keeps it exactly as sent.</p><p class="raw">{"title": "&nbsp; Road repair,sylhet ", "closes": "30/1/27", "value": "BDT 4,50,000", "dept": null}</p></div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><p>In the silver layer, the same notice gets proper fields, real types and tests.</p><dl><dt>Title</dt><dd>Road repair</dd><dt>District</dt><dd>Sylhet</dd><dt>Closes</dt><dd>2027-01-30</dd><dt>Value (BDT)</dt><dd>450,000</dd></dl></div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2"><p>In the gold layer, it can answer a question: where are the open tenders?</p><ul class="bars"><li>Dhaka<i style="width:100%"></i><b>31</b></li><li>Sylhet<i style="width:39%"></i><b>12</b></li><li>Khulna<i style="width:29%"></i><b>9</b></li></ul></div>
+<p class="note">Sample data. Pick a disc to follow the record.</p>
 </div>
 </header>
 <main>
 <style>
-.work{background:var(--rose);color:var(--ink)}
+.work{background:#fff}
 .work>h2{padding-block:clamp(56px,8vw,104px) clamp(28px,4vw,48px)}
 .mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
 .mosaic>div{grid-column:span 4;padding:clamp(28px,4vw,56px) clamp(18px,3.4vw,48px);display:flex;flex-direction:column;gap:14px}
 .mosaic p{max-width:54ch}
-.mosaic .mig{grid-column:span 7;background:#f3dbe2}.mosaic .ing{grid-column:span 5;background:var(--silver)}
-.mod{background:var(--gold)}.cost{background:var(--bronze);color:#fff}.team{background:#6b1230;color:#fff}
-.mig svg{width:100%;max-width:640px;margin-top:auto;padding-top:20px}.mig svg text{font:600 16px Figtree,sans-serif;fill:var(--ink)}
+.mosaic .mig{grid-column:span 7;background:var(--mist)}.mosaic .ing{grid-column:span 5;background:var(--steel)}
+.mod{background:var(--blue);color:#fff}.cost{background:var(--char);color:#fff}.team{background:var(--black);color:#fff}
+.mig svg{width:100%;max-width:640px;margin-top:auto;padding-top:20px}.mig svg text{font:600 15.5px Archivo,sans-serif;fill:var(--ink)}
 .src{font-size:clamp(23px,2.3vw,30px);line-height:1.35!important;margin-top:auto;padding-top:20px}
 .mosaic h3+p{margin-bottom:4px}
 .dash{stroke-dasharray:3 13;animation:run 1.1s linear infinite}@keyframes run{to{stroke-dashoffset:-16}}
@@ -98,7 +100,7 @@ box-shadow:0 30px 44px -14px #17020acc,0 6px 10px #17020a88,inset 0 2px 2px #fff
 <h2 class="wrap">What I work on</h2>
 <div class="mosaic">
 <div class="mig"><h3>Moving platforms onto Databricks</h3><p>I recently completed two migrations: one from Microsoft Fabric, the other from a data warehouse on AWS.</p>
-<svg viewBox="0 0 440 170" role="img" aria-label="Microsoft Fabric and an AWS warehouse both moving into Databricks"><g fill="none" stroke-linecap="round"><path d="M128 36C220 36 210 85 300 85M128 134C220 134 210 85 300 85" stroke="#6b123033" stroke-width="16"/><path class="dash" d="M128 36C220 36 210 85 300 85M128 134C220 134 210 85 300 85" stroke="#6b1230" stroke-width="6"/></g><rect y="12" width="136" height="48" rx="24" fill="#fff"/><rect y="110" width="136" height="48" rx="24" fill="#fff"/><rect x="296" y="55" width="144" height="60" rx="30" fill="#6b1230"/><text x="68" y="42" text-anchor="middle">Microsoft Fabric</text><text x="68" y="140" text-anchor="middle">AWS warehouse</text><text x="368" y="91" text-anchor="middle" style="fill:#fff;font-size:19px">Databricks</text></svg></div>
+<svg viewBox="0 0 440 170" role="img" aria-label="Microsoft Fabric and an AWS warehouse both moving into Databricks"><g fill="none" stroke-linecap="round"><path d="M128 36C220 36 210 85 300 85M128 134C220 134 210 85 300 85" stroke="#1450f52e" stroke-width="16"/><path class="dash" d="M128 36C220 36 210 85 300 85M128 134C220 134 210 85 300 85" stroke="#1450f5" stroke-width="6"/></g><rect y="12" width="136" height="48" rx="24" fill="#fff"/><rect y="110" width="136" height="48" rx="24" fill="#fff"/><rect x="296" y="55" width="144" height="60" rx="30" fill="#1450f5"/><text x="68" y="42" text-anchor="middle">Microsoft Fabric</text><text x="68" y="140" text-anchor="middle">AWS warehouse</text><text x="368" y="91" text-anchor="middle" style="fill:#fff;font-size:19px">Databricks</text></svg></div>
 <div class="ing"><h3>Bringing the data in</h3><p>I build and maintain ingestion pipelines, with Dynamics 365 and Dataverse as the main sources.</p><ul class="src big"><li>Field service</li><li>Contact centre</li><li>Payments</li><li>Service desk</li><li>Documents</li></ul></div>
 <div class="mod"><h3>Modelling for reporting</h3><p>I work across bronze, silver and gold layers serving Australia, New Zealand and the Nordics, and oversee the Power BI reporting on top.</p></div>
 <div class="cost"><h3>Keeping costs down</h3><p>I look after Databricks and Fabric usage: watching what each workload costs and tuning the expensive ones.</p></div>
@@ -106,33 +108,46 @@ box-shadow:0 30px 44px -14px #17020acc,0 6px 10px #17020a88,inset 0 2px 2px #fff
 </div></section>
 
 <style>
-.career{background:var(--rose);color:var(--ink);padding-block:clamp(56px,8vw,104px)}
-.roles{margin-top:clamp(24px,4vw,44px)}
-.roles>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr) minmax(0,1.1fr);gap:10px clamp(24px,4vw,56px);padding-block:30px;border-top:1px solid #2f061540}
-.roles .when{font-weight:600;padding-top:7px}.roles h3+p{font-weight:600;color:#6b1230;margin:4px 0 10px}.roles p{max-width:60ch}
-.res{font-size:15px;line-height:1.4}.res b{display:block;font:400 clamp(44px,5vw,66px)/1 Gloock,Georgia,serif;color:#8f4c22;margin-bottom:6px}
-.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:36px;padding:clamp(26px,3.6vw,48px);background:var(--silver)}
-.edu h3{margin-bottom:8px}
-@media(max-width:800px){.roles>li,.edu{grid-template-columns:minmax(0,1fr)}.roles .when{padding:0}}
+.career{background:#fff;padding-block:clamp(56px,8vw,104px)}
+.career h2{text-align:center}.career .key{display:flex;justify-content:center;gap:28px;margin-top:18px;color:#444b56}
+.key span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:9px;vertical-align:-1px;background:var(--blue)}.key span+span::before{background:#fff;box-shadow:inset 0 0 0 4px var(--blue)}
+.line{--p:1;position:relative;margin-top:clamp(32px,5vw,64px)}
+.line::before,.line::after{content:"";position:absolute;left:50%;top:12px;bottom:0;width:4px;margin-left:-2px;border-radius:2px;background:var(--steel)}
+.line::after{background:var(--blue);transform:scaleY(var(--p));transform-origin:top}
+.line li{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(72px,9vw,128px);padding-bottom:clamp(44px,5vw,72px)}
+.line li:last-child{padding-bottom:0}
+.line li::before{content:"";position:absolute;z-index:1;left:50%;top:4px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--steel);box-shadow:0 0 0 7px #fff;transition:background .3s}
+.line li.on::before{background:var(--blue)}
+.line li.study::before{background:#fff;border:7px solid var(--steel);transition:border-color .3s}.line li.study.on::before{border-color:var(--blue)}
+.side{text-align:right}.line li:nth-child(even) .side{order:2;text-align:left}.line li:nth-child(even) .what{text-align:right}
+.line li:nth-child(even) .what p{margin-left:auto}
+.when{font-weight:700;font-size:18px;line-height:34px}
+.what p{max-width:50ch}.org{font-weight:650;color:var(--blue);margin:5px 0 8px}.what h3{padding-top:2px}
+.res{line-height:1.4;color:#444b56;max-width:26ch;margin-top:12px}.side .res{margin-left:auto}.line li:nth-child(even) .res{margin-left:0}
+.res b{display:block;font-size:clamp(42px,5vw,68px);line-height:1;font-weight:800;font-stretch:115%;letter-spacing:-.035em;color:var(--ink);margin-bottom:6px}
+@media(max-width:760px){.line::before,.line::after{left:12px}.line li{grid-template-columns:minmax(0,1fr);padding-left:46px}.line li::before{left:12px}
+.side{display:contents;text-align:left}.when{order:0}.what{order:1}.res{order:2}.line li .what,.line li:nth-child(even) .what{text-align:left}.line li:nth-child(even) .what p,.side .res{margin-left:0}.career h2{text-align:left}.career .key{justify-content:flex-start}}
 </style>
 <section class="career" id="career"><div class="wrap">
-<h2>Where I’ve worked</h2>
-<ul class="roles">
-<li><p class="when">April 2026 to now</p><div><h3>Senior Data Engineer</h3><p>Flick Anticimex</p><p>National data platform work across Databricks and Microsoft Fabric. Built an end-to-end agent performance pipeline, from REST APIs through to Power BI dashboards.</p></div></li>
-<li><p class="when">July 2024 to April 2025</p><div><h3>Lead BI Developer and Data Engineer</h3><p>Peninsula Australia, formerly Employsure</p><p>Built a new Azure Databricks warehouse from scratch, moving from Google Cloud, while leading the Australia and New Zealand Salesforce data migration.</p></div><p class="res"><b>30,000+</b>clients brought into a single profile</p></li>
-<li><p class="when">July 2022 to July 2024</p><div><h3>Analytics Engineer, Product</h3><p>Ideagen CompliSpace</p><p>Built AWS data pipelines and product analytics that showed where users struggled, then worked with product leads to fix it. Support tickets fell by 30%.</p></div><p class="res"><b>+20</b>point rise in net promoter score, which my insights contributed to</p></li>
-<li><p class="when">March to July 2022</p><div><h3>Data Integrity Specialist</h3><p>NSW Justice Health</p><p>Checked and corrected daily public health data, including the NSW COVID-19 dataset, and trained five team members.</p></div><p class="res"><b>100%</b>of reports delivered on time</p></li>
-<li><p class="when">July 2019 to February 2020</p><div><h3>Business Intelligence Analyst</h3><p>MGH Group</p><p>Wrote a fraud detection system in Python for a ride-hailing service, and a Django asset management system used for 28 entities.</p></div><p class="res"><b>40%</b>cut in monthly fraud losses</p></li>
-</ul>
-<div class="edu"><div><h3>Master of IT, Data Analytics</h3><p>University of Technology Sydney, 2020 to 2021</p><p>High Distinction, GPA 6.65 out of 7</p></div><div><h3>BSc, Computer Science and Engineering</h3><p>BRAC University, 2015 to 2018</p><p>High Distinction, GPA 3.78 out of 4</p></div></div>
+<h2>My path so far</h2>
+<p class="key"><span>Work</span><span>Study</span></p>
+<ol class="line" style="list-style:none;padding:0;margin-bottom:0">
+<li><div class="side"><p class="when">April 2026 to now</p></div><div class="what"><h3>Senior Data Engineer</h3><p class="org">Flick Anticimex</p><p>National data platform work across Databricks and Microsoft Fabric. Built an end-to-end agent performance pipeline, from REST APIs through to Power BI dashboards.</p></div></li>
+<li><div class="side"><p class="when">July 2024 to April 2025</p><p class="res"><b>30,000+</b>clients brought into a single profile</p></div><div class="what"><h3>Lead BI Developer and Data Engineer</h3><p class="org">Peninsula Australia, formerly Employsure</p><p>Built a new Azure Databricks warehouse from scratch, moving from Google Cloud, while leading the Australia and New Zealand Salesforce data migration.</p></div></li>
+<li><div class="side"><p class="when">July 2022 to July 2024</p><p class="res"><b>+20</b>point rise in net promoter score, which my insights contributed to</p></div><div class="what"><h3>Analytics Engineer, Product</h3><p class="org">Ideagen CompliSpace</p><p>Built AWS data pipelines and product analytics that showed where users struggled, then worked with product leads to fix it. Support tickets fell by 30%.</p></div></li>
+<li><div class="side"><p class="when">March to July 2022</p><p class="res"><b>100%</b>of reports delivered on time</p></div><div class="what"><h3>Data Integrity Specialist</h3><p class="org">NSW Justice Health</p><p>Checked and corrected daily public health data, including the NSW COVID-19 dataset, and trained five team members.</p></div></li>
+<li class="study"><div class="side"><p class="when">March 2020 to December 2021</p><p class="res"><b>6.65</b>GPA out of 7</p></div><div class="what"><h3>Master of IT, Data Analytics</h3><p class="org">University of Technology Sydney</p><p>Graduated with High Distinction.</p></div></li>
+<li><div class="side"><p class="when">July 2019 to February 2020</p><p class="res"><b>40%</b>cut in monthly fraud losses</p></div><div class="what"><h3>Business Intelligence Analyst</h3><p class="org">MGH Group</p><p>Wrote a fraud detection system in Python for a ride-hailing service, and a Django asset management system used for 28 entities.</p></div></li>
+<li class="study"><div class="side"><p class="when">January 2015 to December 2018</p><p class="res"><b>3.78</b>GPA out of 4</p></div><div class="what"><h3>BSc, Computer Science and Engineering</h3><p class="org">BRAC University</p><p>Graduated with High Distinction.</p></div></li>
+</ol>
 </div></section>
 
 <style>
-.tools{background:var(--velvet);padding-block:clamp(56px,8vw,104px)}
+.tools{background:var(--black);color:#fff;padding-block:clamp(56px,8vw,104px)}
 .kit{margin-top:clamp(24px,4vw,44px)}
 .kit>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 32px;align-items:baseline;padding-block:18px;border-top:1px solid #ffffff40}
-.kit h3{font:500 17px Figtree,sans-serif;color:#f2d0da}
-.kit .big{font-size:clamp(26px,3.8vw,46px);line-height:1.2;display:flex;flex-wrap:wrap;gap:4px clamp(22px,4vw,56px)}
+.kit h3{font:500 17px Archivo,sans-serif;letter-spacing:0;color:#aeb8c8}
+.kit .big{font-size:clamp(23px,3.1vw,38px);line-height:1.2;display:flex;flex-wrap:wrap;gap:4px clamp(22px,4vw,56px)}
 @media(max-width:640px){.kit>li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="tools" id="tools"><div class="wrap">
@@ -145,10 +160,10 @@ box-shadow:0 30px 44px -14px #17020acc,0 6px 10px #17020a88,inset 0 2px 2px #fff
 </ul></div></section>
 
 <style>
-.proj{background:var(--rose);color:var(--ink);padding-block:clamp(56px,8vw,104px)}
+.proj{background:#fff;padding-block:clamp(56px,8vw,104px)}
 .proj .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:center}
 .proj h3{margin:36px 0 10px}.proj p{max-width:48ch}
-.proj svg{width:100%;max-width:500px;justify-self:center;filter:drop-shadow(0 22px 24px #2f061533)}
+.proj svg{width:100%;max-width:500px;justify-self:center;filter:drop-shadow(0 22px 24px #14234f38)}
 .scan{animation:scan 5s ease-in-out infinite alternate}@keyframes scan{from{transform:translateY(0)}to{transform:translateY(300px)}}
 @media(max-width:800px){.proj .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -156,17 +171,17 @@ box-shadow:0 30px 44px -14px #17020acc,0 6px 10px #17020a88,inset 0 2px 2px #fff
 <div><h2>Side projects</h2>
 <h3><a href="https://bdtender.com">bdtender.com</a></h3><p>A tender notification portal for Bangladesh, which I run outside my day job.</p>
 <h3>Reading tenders from newspapers</h3><p>A pipeline that finds and extracts tender notices from e-paper pages, using OpenCV and Tesseract OCR.</p></div>
-<svg viewBox="0 0 440 470" role="img" aria-label="Drawing of a newspaper page with two tender notices picked out"><g transform="rotate(-3 220 235)"><path d="M40 30h360v410H40z" fill="#fff"/><text x="220" y="78" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="34" fill="#2f0615">The Daily Notice</text><path d="M60 94h320M60 99h320" stroke="#2f0615"/><g id="lines" stroke="#c9b3ba" stroke-width="5"></g><path d="M172 116h208v92H172z" fill="#cdd2d8"/><path d="M172 208l62-52 44 34 36-26 66 44z" fill="#9aa3ad"/><g fill="#ecb93f55" stroke="#8f4c22" stroke-width="4"><path d="M54 232h108v96H54zM276 318h110v104H276z"/></g><g font-family="Figtree,sans-serif" font-size="15" font-weight="700" fill="#fff"><path d="M54 208h66v24H54zM276 294h66v24h-66z" fill="#8f4c22"/><text x="61" y="225">Tender</text><text x="283" y="311">Tender</text></g><path class="scan" d="M40 112h360" stroke="#c2255c" stroke-width="3"/></g></svg>
+<svg viewBox="0 0 440 470" role="img" aria-label="Drawing of a newspaper page with two tender notices picked out"><g transform="rotate(-3 220 235)"><path d="M40 30h360v410H40z" fill="#fff"/><text x="220" y="78" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="32" fill="#14161a">The Daily Notice</text><path d="M60 94h320M60 99h320" stroke="#14161a"/><g id="lines" stroke="#c3cad6" stroke-width="5"></g><path d="M172 116h208v92H172z" fill="#d3dae5"/><path d="M172 208l62-52 44 34 36-26 66 44z" fill="#9aa3ad"/><g fill="#1450f51f" stroke="#1450f5" stroke-width="4"><path d="M54 232h108v96H54zM276 318h110v104H276z"/></g><g font-family="Archivo,sans-serif" font-size="15" font-weight="700" fill="#fff"><path d="M54 208h66v24H54zM276 294h66v24h-66z" fill="#1450f5"/><text x="61" y="225">Tender</text><text x="283" y="311">Tender</text></g><path class="scan" d="M40 112h360" stroke="#0b0c0e" stroke-width="3"/></g></svg>
 </div></section>
 </main>
 
 <style>
-footer{background:linear-gradient(115deg,#d39a24,#f6d06a 30%,#e6ae35 52%,#fbe092 72%,#d9a02a);color:var(--ink);padding-block:clamp(64px,9vw,120px)}
+footer{background:var(--blue);color:#fff;padding-block:clamp(64px,9vw,120px)}
 footer h2{font-size:clamp(44px,8vw,104px)}
 footer p{margin:14px 0 30px;font-size:19px}
 .links{display:flex;flex-wrap:wrap;gap:14px}
-.links a{display:inline-flex;align-items:center;min-height:56px;padding:8px 28px;border-radius:28px;font-weight:600;font-size:18px;text-decoration:none;border:2px solid var(--ink);overflow-wrap:anywhere}
-.links a:first-child{background:var(--ink);color:#fff}.links a:hover{background:#6b1230;border-color:#6b1230;color:#fff}footer :focus-visible{outline-color:var(--ink);border-radius:28px}
+.links a{display:inline-flex;align-items:center;min-height:56px;padding:8px 28px;border-radius:28px;font-weight:600;font-size:18px;text-decoration:none;border:2px solid #fff;overflow-wrap:anywhere}
+.links a:first-child{background:#fff;color:var(--ink)}.links a:hover,.links a:first-child:hover{background:var(--black);border-color:var(--black);color:#fff}footer :focus-visible{outline-color:#fff;border-radius:28px}
 </style>
 <footer id="contact"><div class="wrap">
 <h2>Get in touch</h2>
@@ -184,13 +199,17 @@ pick(0);
 // Light on the metal follows the pointer
 const hero=document.querySelector('.hero'),still=matchMedia('(prefers-reduced-motion:reduce)');
 hero.addEventListener('pointermove',e=>{if(!still.matches)hero.style.setProperty('--a',20+e.clientX/innerWidth*70+e.clientY/innerHeight*25+'deg')});
+// Timeline fills with blue as you scroll
+const line=document.querySelector('.line'),stops=[...line.children];
+const fill=()=>{const b=line.getBoundingClientRect(),y=innerHeight*.62;line.style.setProperty('--p',Math.min(1,Math.max(0,(y-b.top)/b.height)));for(const e of stops)e.classList.toggle('on',e.getBoundingClientRect().top<y)};
+addEventListener('scroll',fill,{passive:true});addEventListener('resize',fill);fill();
 // Newspaper text lines
 let s='';for(let y=122;y<430;y+=11)for(const x of[60,172,282]){if((y<214&&x>60)||(x===60&&y>200&&y<222)||(x===282&&y>284&&y<322))continue;const w=[96,88,96,74][(y*7+x)%4];s+=`<path d="M${x} ${y}h${w}"/>`}
 document.getElementById('lines').innerHTML=s;
 // Records: scattered on the left, in neat rows by the right
 const c=document.getElementById('flow'),g=c.getContext('2d'),rnd=Math.random;let W=0,H=0,seen=true,raf=0,last=0;
 const P=Array.from({length:230},()=>({x:rnd(),y:rnd(),l:Math.floor(rnd()*7),r:rnd()*3,v:.028+rnd()*.03}));
-const cols=[[214,139,88],[222,228,234],[246,200,84]];
+const cols=[[30,34,40],[142,153,170],[20,80,245]];
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t|0);
 const draw=now=>{raf=0;const dt=Math.min(.05,(now-last)/1000||0);last=now;g.clearRect(0,0,W,H);const k=W<640?.45:1;
 for(let i=0;i<P.length*k;i++){const p=P[i];if(!still.matches)p.x+=p.v*dt;if(p.x>1.02){p.x=-.02;p.y=rnd()}
