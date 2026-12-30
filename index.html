@@ -4,84 +4,158 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alvee Rahman, senior data engineer</title>
-<meta name="claude:search" content="Portfolio website for Alvee Rahman, a senior data engineer in Sydney. White, charcoal, black and blue. Opens on an illustrated data app, then work, apps and AI, a career timeline, clickable bronze, silver and gold medals showing how a record is cleaned, tools, side projects and contact links.">
-<meta name="description" content="Alvee Rahman is a senior data engineer in Sydney, working on data platforms, apps and AI with Databricks, Microsoft Fabric and dbt.">
+<meta name="claude:search" content="Portfolio website for Alvee Rahman, a senior data engineer in Sydney. White and soft grey with blue accents. Opens on a drawing of sources, pipelines, models and apps, then four case studies with sample-data visuals, more projects, skills, ways of working, a career timeline, side projects and contact links.">
+<meta name="description" content="Alvee Rahman turns messy operational data into reliable pipelines, trusted models and tools that business teams use themselves. Mostly on Databricks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alvee09.github.io/">
 <meta property="og:title" content="Alvee Rahman, senior data engineer">
-<meta property="og:description" content="Data platforms on Databricks, Microsoft Fabric and dbt.">
+<meta property="og:description" content="I turn messy operational data into tools people use.">
+<link rel="canonical" href="https://alvee09.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231450f5'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light;--black:#0b0c0e;--char:#2a2e35;--white:#fff;--mist:#eef1f6;--steel:#d3dae5;--blue:#1450f5;--ink:#14161a}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin.woff2) format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:swap}
+:root{color-scheme:light;--black:#0b0c0e;--white:#fff;--mist:#f2f4f8;--steel:#d3dae5;--blue:#1450f5;--ink:#14161a;--soft:#4b5360}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
 h1,h2,h3,.big{font-weight:750;font-stretch:112%;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}
-h2{font-size:clamp(34px,4.8vw,58px)}h3{font-size:clamp(22px,2.2vw,29px)}
+h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:clamp(23px,2.4vw,31px)}
 a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
 .wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:5px;border-radius:4px}
+.sec{padding-block:clamp(56px,8vw,104px)}.mist{background:var(--mist)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:4px}
+.skip{position:absolute;left:12px;top:-80px;z-index:5;background:var(--ink);color:#fff;padding:12px 18px}.skip:focus{top:12px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<style>
-.hero{position:relative;background:linear-gradient(#fff 35%,var(--mist));overflow:hidden}
+
 nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);padding-block:14px}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
 nav a:first-child{font-size:21px;font-weight:750;font-stretch:112%;letter-spacing:-.02em;margin-right:auto}
-.hero .wrap{position:relative}
-.open{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px clamp(40px,6vw,96px);align-items:center;padding-block:clamp(28px,5vw,72px) clamp(48px,7vw,96px)}
-.hero{background:linear-gradient(90deg,#fff 66%,var(--blue) 66%) no-repeat 0 72px}
-h1{font-size:clamp(36px,4.7vw,62px)}
-.open p.lead{max-width:50ch;margin-top:22px;font-size:18px;color:#444b56}
-.go2{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.go2 a{display:inline-flex;align-items:center;min-height:50px;padding:6px 24px;border-radius:25px;border:2px solid var(--ink);font-weight:600;text-decoration:none}.go2 a:first-child{background:var(--ink);color:#fff}.go2 a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
-.app{background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 40px 70px -24px #06124699,0 0 0 1px #14161a1a;overflow:hidden;font-size:15px;line-height:1.45}
-.app .bar{display:flex;gap:7px;padding:14px 16px;background:var(--char)}.app .bar i{width:11px;height:11px;border-radius:50%;background:#6c7685}
-.app .in{padding:clamp(16px,2vw,26px);display:grid;gap:18px}
-.app strong{font-size:18px}.cols{display:flex;align-items:flex-end;gap:8px;height:130px;border-bottom:2px solid var(--ink)}.cols i{flex:1;background:var(--steel);border-radius:3px 3px 0 0;transform-origin:bottom;animation:up .8s cubic-bezier(.2,.8,.2,1) backwards}.cols i:nth-child(6){background:var(--blue)}
-@keyframes up{from{transform:scaleY(0)}}
-.ask{justify-self:end;background:var(--ink);color:#fff;padding:10px 16px;border-radius:18px 18px 4px 18px}.ans{background:var(--mist);padding:12px 16px;border-radius:18px 18px 18px 4px;max-width:36ch}
-.app small{font-size:13px;color:#5a6270}
-@media(max-width:820px){.open{grid-template-columns:minmax(0,1fr)}.hero{background:linear-gradient(#fff calc(100% - 250px),var(--blue) calc(100% - 250px))}}
+.open{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px clamp(32px,6vw,88px);align-items:end;padding-block:clamp(28px,4.4vw,60px) clamp(28px,4vw,52px)}
+h1{font-size:clamp(38px,5.4vw,70px)}
+.lead{max-width:48ch;font-size:18px;color:var(--soft)}
+.go2{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.go2 a{display:inline-flex;align-items:center;min-height:50px;padding:6px 24px;border-radius:25px;border:2px solid var(--blue);font-weight:600;text-decoration:none;color:var(--blue)}.go2 a:first-child,.go2 a:hover{background:var(--blue);color:#fff}.go2 a:first-child:hover{background:var(--ink);border-color:var(--ink)}
+.flow{background:var(--mist);padding-block:clamp(24px,3.4vw,44px)}
+.flow ol{list-style:none;margin-block:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.flow svg{display:block;width:100%}
+.flow h2{font-size:clamp(21px,2vw,26px);margin-top:18px}.flow p{color:var(--soft);line-height:1.45;margin-top:6px;padding-right:22px;max-width:32ch}
+.run{stroke-dasharray:2 14;animation:run 1.2s linear infinite}@keyframes run{to{stroke-dashoffset:-16}}
+@media(max-width:820px){.open{grid-template-columns:minmax(0,1fr)}.flow ol{gap:14px}.flow ol,.flow li{grid-template-columns:minmax(0,1fr)}.flow li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:18px;align-items:center}.flow h2{margin-top:0}.flow p{padding:0}}
 @media(max-width:640px){nav{gap:14px}nav a{font-size:15px}nav a:first-child{font-size:18px}nav .wide{display:none}}
+
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px clamp(32px,6vw,88px);align-items:center;margin-top:clamp(48px,7vw,96px)}
+h2+.case{margin-top:clamp(28px,4vw,48px)}.case dl{margin-top:22px;display:grid;gap:16px}.case dt{font-weight:650;color:var(--blue)}.case dd{max-width:52ch}
+.nums{margin-top:8px;display:flex;flex-wrap:wrap;gap:10px 36px;margin-bottom:6px}
+.nums span{line-height:1.35;color:var(--soft)}.nums b,.fact b{display:block;color:var(--ink);font-size:clamp(38px,4.4vw,56px);font-weight:800;font-stretch:115%;letter-spacing:-.035em;line-height:1.05}
+.shot{background:var(--mist);border-radius:20px;padding:clamp(16px,3.4vw,44px)}
+.ui{background:#fff;border-radius:12px;box-shadow:0 24px 40px -24px #14234f59,0 0 0 1px #14161a14;padding:clamp(16px,2vw,24px);font-size:15px;line-height:1.4}
+.ui strong{display:block;font-size:18px;margin-bottom:12px}
+.shot small{display:block;margin-top:14px;font-size:14px;color:var(--soft)}
+.rows li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:10px;border-top:1px solid #14161a1a}
+.rows span{color:var(--soft)}.rows em{flex:none;font-style:normal;font-weight:600;font-size:14px;padding:3px 11px;border-radius:12px;background:var(--mist)}.rows em.y{background:#dfe8ff;color:#0a37b8}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.pick label{font-weight:600;font-size:14px}.pick select{display:block;width:100%;min-height:44px;margin-top:4px;padding:0 8px;font:16px Archivo,system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #7d8796;border-radius:8px}
+#docs{height:226px;overflow:auto}
+.zip{width:100%;min-height:48px;margin-top:12px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:600 16px Archivo,system-ui,sans-serif;cursor:pointer}.zip:hover{background:#0a37b8}.zip:disabled{background:#e3e7ee;color:var(--soft);cursor:default}
+#said{min-height:21px;margin-top:8px;color:var(--soft)}
+.wait{display:grid;gap:12px}.wait li{display:grid;grid-template-columns:78px minmax(0,1fr) 26px;gap:10px;align-items:center}.wait i{display:block;height:24px;border-radius:4px;background:#b9c4d6}.wait li:last-child i{background:var(--blue)}.wait b{text-align:right}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.pick{grid-template-columns:minmax(0,1fr)}}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);margin-top:clamp(28px,4vw,48px)}
+.two p{max-width:54ch;margin-top:12px}.two .fact{margin-top:22px;color:var(--soft);line-height:1.35}
+.also{margin-top:clamp(40px,5vw,64px)}.also h3{margin-bottom:16px}
+.also ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,88px)}.also li{padding-block:12px;border-top:1px solid #14161a26}
+.kit{margin-top:clamp(24px,4vw,44px)}
+.kit li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:4px 32px;align-items:baseline;padding-block:20px;border-top:1px solid #14161a26}
+.kit p{color:var(--soft);max-width:62ch}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(32px,6vw,88px);margin-top:clamp(28px,4vw,48px)}
+.how li{font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:550;text-wrap:pretty}
+@media(max-width:700px){.two,.also ul,.kit li,.how{grid-template-columns:minmax(0,1fr)}}
 </style>
-<header class="hero" id="top">
-<nav class="wrap" aria-label="Main"><a href="#top">Alvee Rahman</a><a href="#work">Work</a><a href="#career">Timeline</a><a class="wide" href="#tools">Tools</a><a class="wide" href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+<header id="top">
+<nav class="wrap" aria-label="Main"><a href="#top">Alvee Rahman</a><a href="#work">Work</a><a class="wide" href="#skills">What I do</a><a href="#career">Timeline</a><a class="wide" href="#projects">Side projects</a><a href="#contact">Contact</a></nav>
 <div class="wrap open">
-<div><h1>Data platforms, and the apps and AI that run on them</h1>
-<p class="lead">I’m Alvee Rahman, a senior data engineer in Sydney. I lead a team of three at Flick Anticimex, working mostly in Databricks, Microsoft Fabric and dbt.</p>
+<h1>I turn messy operational data into tools people use</h1>
+<div><p class="lead">I’m Alvee Rahman, a senior data engineer in Sydney, working at Flick, a pest control company. I build reliable pipelines, trusted models, and tools that business teams use themselves, mostly on Databricks.</p>
 <div class="go2"><a href="#work">See my work</a><a href="#contact">Get in touch</a></div></div>
-<div class="app" role="img" aria-label="Illustration of a data app: a bar chart of weekly jobs with an AI assistant answering a question about it"><div class="bar"><i></i><i></i><i></i></div><div class="in"><strong>Jobs completed each week</strong><div class="cols"><i style="height:52%"></i><i style="height:60%"></i><i style="height:57%"></i><i style="height:68%"></i><i style="height:71%"></i><i style="height:94%"></i><i style="height:76%"></i></div><span class="ask">Which week was busiest?</span><span class="ans">Week 6, about a third higher than the week before.</span><small>Illustration with sample data</small></div></div>
 </div>
+<div class="flow"><ol class="wrap" aria-label="How data moves from sources to apps">
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><g fill="none" stroke="#c3cddd" stroke-width="10"><path d="M70 40C140 20 160 45 240 45M120 80C170 95 190 75 240 75M80 118C150 140 170 105 240 105"/></g><g stroke="#8d99ab" stroke-width="2"><g transform="rotate(-14 50 45)"><path d="M26 12h36l14 14v52H26z" fill="#fff"/><path d="M36 38h28M36 48h30M36 58h18" stroke="#c3cddd" stroke-width="4"/></g><g transform="rotate(11 128 72)"><rect x="92" y="48" width="70" height="46" rx="4" fill="#fff"/><path d="M92 62h70M116 48v46M139 48v46M92 78h70"/></g><g transform="rotate(-6 60 115)"><rect x="34" y="94" width="54" height="42" rx="10" fill="#fff"/><circle cx="61" cy="115" r="9" fill="#1450f5" stroke="none"/><path d="M44 94l-6-12M78 94l6-12"/></g></g></svg><div><h2>Sources</h2><p>Dynamics 365, SharePoint, Genesys, devices and PDFs</p></div></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 45h240M0 75h240M0 105h240" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M0 45h240M0 75h240M0 105h240" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="88" y="20" width="64" height="110" rx="14" fill="#1450f5"/><path d="M109 45l8 8 14-16M109 75l8 8 14-16M109 105l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h2>Pipelines</h2><p>Incremental loads that are safe to run again</p></div></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 45h60M0 75h240M0 105h60" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M190 75h50" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="46" y="18" width="148" height="114" rx="8" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M47 26a7 7 0 0 1 7-7h132a7 7 0 0 1 7 7v15H47z" fill="#1450f5"/><path d="M60 58h30M106 58h30M152 58h28M60 78h30M106 78h30M152 78h28M60 98h30M106 98h30M152 98h28M60 118h30M106 118h30M152 118h28" stroke="#b4c0d2" stroke-width="6"/></svg><div><h2>Models</h2><p>dbt models that match and deduplicate records</p></div></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 75h60" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M0 75h50" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="40" y="10" width="190" height="130" rx="10" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M40 32h190" stroke="#8d99ab" stroke-width="2"/><g fill="#b4c0d2"><circle cx="54" cy="21" r="4"/><circle cx="67" cy="21" r="4"/><rect x="56" y="92" width="16" height="32"/><rect x="78" y="78" width="16" height="46"/><rect x="100" y="66" width="16" height="58"/></g><rect x="122" y="50" width="16" height="74" fill="#1450f5"/><rect x="154" y="50" width="62" height="20" rx="4" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M154 84h62" stroke="#d3dae5" stroke-width="6"/><rect x="154" y="98" width="62" height="26" rx="6" fill="#1450f5"/><path d="M170 111h30" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><div><h2>Apps</h2><p>Databricks Apps, live dashboards and Genie agents</p></div></li>
+</ol></div>
 </header>
 <main>
-<style>
-.work{background:#fff}
-.work>h2{padding-block:clamp(56px,8vw,104px) clamp(28px,4vw,48px)}
-.mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
-.mosaic>div{grid-column:span 4;padding:clamp(28px,4vw,56px) clamp(18px,3.4vw,48px);display:flex;flex-direction:column;gap:14px}
-.mosaic p{max-width:54ch}
-.mosaic .mig{grid-column:span 7;background:var(--mist)}.mosaic .ing{grid-column:span 5;background:var(--steel)}
-.mosaic .apps{grid-column:span 8;background:var(--blue);color:#fff}.mod{background:var(--char);color:#fff}.mosaic .cost,.mosaic .team{grid-column:span 6}.cost{background:var(--mist)}.team{background:var(--black);color:#fff}
-.mig svg{width:100%;max-width:640px;margin-top:auto;padding-top:20px}.mig svg text{font:600 15.5px Archivo,sans-serif;fill:var(--ink)}
-.src{font-size:clamp(23px,2.3vw,30px);line-height:1.35!important;margin-top:auto;padding-top:20px}
-.mosaic h3+p{margin-bottom:4px}
-.dash{stroke-dasharray:3 13;animation:run 1.1s linear infinite}@keyframes run{to{stroke-dashoffset:-16}}
-@media(max-width:860px){.mosaic>div,.mosaic .mig,.mosaic .ing,.mosaic .apps,.mosaic .cost,.mosaic .team{grid-column:1/-1}}
-</style>
-<section class="work" id="work">
-<h2 class="wrap">What I work on</h2>
-<div class="mosaic">
-<div class="mig"><h3>Moving platforms onto Databricks</h3><p>I recently completed two migrations: one from Microsoft Fabric, the other from a data warehouse on AWS.</p>
-<svg viewBox="0 0 440 170" role="img" aria-label="Microsoft Fabric and an AWS warehouse both moving into Databricks"><g fill="none" stroke-linecap="round"><path d="M128 36C220 36 210 85 300 85M128 134C220 134 210 85 300 85" stroke="#1450f52e" stroke-width="16"/><path class="dash" d="M128 36C220 36 210 85 300 85M128 134C220 134 210 85 300 85" stroke="#1450f5" stroke-width="6"/></g><rect y="12" width="136" height="48" rx="24" fill="#fff"/><rect y="110" width="136" height="48" rx="24" fill="#fff"/><rect x="296" y="55" width="144" height="60" rx="30" fill="#1450f5"/><text x="68" y="42" text-anchor="middle">Microsoft Fabric</text><text x="68" y="140" text-anchor="middle">AWS warehouse</text><text x="368" y="91" text-anchor="middle" style="fill:#fff;font-size:19px">Databricks</text></svg></div>
-<div class="ing"><h3>Bringing the data in</h3><p>I build and maintain ingestion pipelines, with Dynamics 365 and Dataverse as the main sources.</p><ul class="src big"><li>Field service</li><li>Contact centre</li><li>Payments</li><li>Service desk</li><li>Documents</li></ul></div>
-<div class="apps"><h3>Supporting apps and AI</h3><p>I support the tools people use on top of the platform, not only the data underneath.</p><ul class="src big"><li>Databricks Apps</li><li>AI capabilities</li><li>Claude Artifacts turned into apps</li></ul></div>
-<div class="mod"><h3>Modelling for reporting</h3><p>I work across bronze, silver and gold layers serving Australia, New Zealand and the Nordics, and oversee the Power BI reporting on top.</p></div>
-<div class="cost"><h3>Keeping costs down</h3><p>I look after Databricks and Fabric usage: watching what each workload costs and tuning the expensive ones.</p></div>
-<div class="team"><h3>Leading the team</h3><p>I lead three people and stay hands-on. I’ve worked with stakeholders in Australia, New Zealand, the UK, Denmark, Sweden and Norway.</p></div>
+<section class="sec" id="work"><div class="wrap">
+<h2>Case studies</h2>
+
+<article class="case"><div><h3>Document ingestion at scale</h3><dl>
+<div><dt>Problem</dt><dd>Invoice and service report PDFs sat in Dynamics and SharePoint, and needed to be in Databricks.</dd></div>
+<div><dt>What I built</dt><dd>Incremental pipelines that can stop and pick up where they left off, with one state row per document.</dd></div>
+<div><dt>Result</dt><dd><div class="nums"><span><b>8M+</b>invoices in scope</span><span><b>2.7M+</b>service reports tracked</span></div></dd></div></dl></div>
+<div class="shot"><div class="ui"><strong>One row per document</strong><ul class="rows"><li><div>Invoice, sample A<br><span>Dynamics</span></div><em class="y">Loaded</em></li><li><div>Service report, sample B<br><span>SharePoint</span></div><em class="y">Loaded</em></li><li><div>Service report, sample C<br><span>SharePoint</span></div><em>Retry next run</em></li><li><div>Invoice, sample D<br><span>Dynamics</span></div><em>Waiting</em></li></ul></div><small>Illustration with made-up data</small></div></article>
+
+<article class="case"><div><h3>Self-service PDF export app</h3><dl>
+<div><dt>Problem</dt><dd>Getting a set of invoices or service reports meant running notebooks by hand.</dd></div>
+<div><dt>What I built</dt><dd>A Databricks App that finds documents by customer group, account, location or date, then downloads them as a ZIP.</dd></div>
+<div><dt>Result</dt><dd>The app replaced the manual notebook runs. I later extended it to open credit notes.</dd></div></dl></div>
+<div class="shot"><div class="ui"><strong>Find documents</strong><div class="pick"><label for="f0">Group<select id="f0"></select></label><label for="f1">Location<select id="f1"></select></label><label for="f2">Month<select id="f2"></select></label></div><ul class="rows" id="docs" tabindex="0" aria-label="Matching sample documents"></ul><button class="zip" id="zip" type="button">Download as ZIP</button><p id="said" role="status"></p></div><small>Simplified demo with made-up data. Try the filters.</small></div></article>
+
+<article class="case"><div><h3>Commission automation</h3><dl>
+<div><dt>Problem</dt><dd>Residential and technician commissions relied on manual steps in Excel and Power BI.</dd></div>
+<div><dt>What I built</dt><dd>Databricks notebooks that produce the payout files, covering top-ups, exceptions and already-paid checks.</dd></div>
+<div><dt>Result</dt><dd><div class="nums"><span><b>About 900</b>opportunities covered in one monthly run</span></div></dd></div></dl></div>
+<div class="shot"><div class="ui"><strong>Monthly run</strong><ul class="rows"><li>Sample opportunity 1<em class="y">Pay</em></li><li>Sample opportunity 2<em class="y">Pay top-up</em></li><li>Sample opportunity 3<em>Already paid, skip</em></li><li>Sample opportunity 4<em>Exception, review</em></li><li>Sample opportunity 5<em class="y">Pay</em></li></ul></div><small>Illustration with made-up data</small></div></article>
+
+<article class="case"><div><h3>Work order invoicing dashboard</h3><dl>
+<div><dt>Problem</dt><dd>The invoicing team needed to see completed work that hadn’t been invoiced.</dd></div>
+<div><dt>What I built</dt><dd>A dashboard that lists that work, refreshes five times a day and tracks items as they clear.</dd></div>
+<div><dt>Result</dt><dd><div class="nums"><span><b>1.9M+</b>work orders covered</span></div>Used by the invoicing team.</dd></div></dl></div>
+<div class="shot"><div class="ui"><strong>Completed, not yet invoiced</strong><ul class="wait"><li>Refresh 1<i style="width:100%"></i><b>40</b></li><li>Refresh 2<i style="width:85%"></i><b>34</b></li><li>Refresh 3<i style="width:65%"></i><b>26</b></li><li>Refresh 4<i style="width:45%"></i><b>18</b></li><li>Refresh 5<i style="width:27.5%"></i><b>11</b></li></ul></div><small>Illustration with made-up data</small></div></article>
+</div></section>
+
+<section class="sec mist" id="more"><div class="wrap">
+<h2>More projects</h2>
+<div class="two">
+<div><h3>Contact centre insights</h3><p>A Genesys pipeline and dashboard linking what callers first say to the detected intent, confidence, queue, skill and wrap-up outcome.</p><p class="fact"><b>Hourly</b>refresh on weekdays</p></div>
+<div><h3>Smart device data</h3><p>Ingestion and dbt models for IoT pest-monitoring devices, including matching devices to customer sites. I also contributed to a colleague’s customer reporting app.</p><p class="fact"><b>2.5B+</b>rows in the events table</p></div>
+</div>
+<div class="also"><h3>Also worked on</h3><ul>
+<li>CRM account migration: field mapping, option sets and row-count reconciliation</li>
+<li>Mapping gold tables to a group-wide data blueprint</li>
+<li>Email and SMS marketing models</li>
+<li>Google Business reviews ingestion (in progress)</li>
+<li>Migrations to Databricks from Microsoft Fabric and an AWS data warehouse</li>
+<li>Watching and tuning Databricks and Fabric costs</li>
+</ul></div>
+</div></section>
+
+<section class="sec" id="skills"><div class="wrap">
+<h2>What I do</h2>
+<ul class="kit">
+<li><h3>Data engineering</h3><p>Databricks, Python and PySpark, SQL, Delta, Unity Catalog, incremental loads and jobs</p></li>
+<li><h3>Analytics engineering</h3><p>dbt models across bronze, silver and gold, entity matching and deduplication</p></li>
+<li><h3>Integrations</h3><p>Dynamics 365 and Dataverse, SharePoint through Microsoft Graph, Genesys and IoT device data</p></li>
+<li><h3>Unstructured data</h3><p>Large-scale PDF ingestion, OCR and AI document parsing</p></li>
+<li><h3>Internal products</h3><p>Databricks Apps with Streamlit, live dashboards, Genie agents and Claude Artifacts turned into apps</p></li>
+<li><h3>Finance and operations</h3><p>Invoicing, commissions, reconciliation, and Power BI logic rebuilt in SQL</p></li>
+<li><h3>Also used</h3><p>Microsoft Fabric, Azure Data Factory, Power BI, Tableau, QuickSight, Azure, AWS and Google Cloud</p></li>
+</ul></div></section>
+
+<section class="sec mist" id="how"><div class="wrap">
+<h2>How I work</h2>
+<ul class="how">
+<li>I trace mismatched numbers to the exact row and rule that caused them.</li>
+<li>I care about no duplicates, safe re-runs and clear audit trails.</li>
+<li>I automate repeat work and give people a button, not a notebook.</li>
+<li>I ship quickly, then improve from user feedback.</li>
+</ul>
 </div></section>
 
 <style>
@@ -109,7 +183,7 @@ h1{font-size:clamp(36px,4.7vw,62px)}
 <h2>My path so far</h2>
 <p class="key"><span>Work</span><span>Study</span></p>
 <ol class="line" style="list-style:none;padding:0;margin-bottom:0">
-<li><div class="side"><p class="when">April 2026 to now</p></div><div class="what"><h3>Senior Data Engineer</h3><p class="org">Flick Anticimex</p><p>National data platform work across Databricks and Microsoft Fabric. Built an end-to-end agent performance pipeline, from REST APIs through to Power BI dashboards.</p></div></li>
+<li><div class="side"><p class="when">April 2026 to now</p></div><div class="what"><h3>Senior Data Engineer</h3><p class="org">Flick Anticimex</p><p>National data platform work across Databricks and Microsoft Fabric, leading a team of three. Built an end-to-end agent performance pipeline, from REST APIs through to Power BI dashboards.</p></div></li>
 <li><div class="side"><p class="when">July 2024 to April 2025</p><p class="res"><b>30,000+</b>clients brought into a single profile</p></div><div class="what"><h3>Lead BI Developer and Data Engineer</h3><p class="org">Peninsula Australia, formerly Employsure</p><p>Built a new Azure Databricks warehouse from scratch, moving from Google Cloud, while leading the Australia and New Zealand Salesforce data migration.</p></div></li>
 <li><div class="side"><p class="when">July 2022 to July 2024</p><p class="res"><b>+20</b>point rise in net promoter score, which my insights contributed to</p></div><div class="what"><h3>Analytics Engineer, Product</h3><p class="org">Ideagen CompliSpace</p><p>Built AWS data pipelines and product analytics that showed where users struggled, then worked with product leads to fix it. Support tickets fell by 30%.</p></div></li>
 <li><div class="side"><p class="when">March to July 2022</p><p class="res"><b>100%</b>of reports delivered on time</p></div><div class="what"><h3>Data Integrity Specialist</h3><p class="org">NSW Justice Health</p><p>Checked and corrected daily public health data, including the NSW COVID-19 dataset, and trained five team members.</p></div></li>
@@ -166,24 +240,6 @@ box-shadow:0 16px 22px -10px #14234f80,0 3px 6px #14234f40,inset 0 2px 2px #ffff
 </div></section>
 
 <style>
-.tools{background:var(--black);color:#fff;padding-block:clamp(56px,8vw,104px)}
-.kit{margin-top:clamp(24px,4vw,44px)}
-.kit>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 32px;align-items:baseline;padding-block:18px;border-top:1px solid #ffffff40}
-.kit h3{font:500 17px Archivo,sans-serif;letter-spacing:0;color:#aeb8c8}
-.kit .big{font-size:clamp(23px,3.1vw,38px);line-height:1.2;display:flex;flex-wrap:wrap;gap:4px clamp(22px,4vw,56px)}
-@media(max-width:640px){.kit>li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="tools" id="tools"><div class="wrap">
-<h2>Tools I use</h2>
-<ul class="kit">
-<li><h3>Data platforms</h3><ul class="big"><li>Databricks</li><li>Delta Lake</li><li>Unity Catalog</li><li>Microsoft Fabric</li></ul></li>
-<li><h3>Build and move data</h3><ul class="big"><li>SQL</li><li>Python</li><li>PySpark</li><li>dbt</li><li>Azure Data Factory</li></ul></li>
-<li><h3>Sources and reporting</h3><ul class="big"><li>Dynamics 365</li><li>Dataverse</li><li>Power BI</li><li>Tableau</li><li>QuickSight</li></ul></li>
-<li><h3>Apps and AI</h3><ul class="big"><li>Databricks Apps</li><li>Claude</li></ul></li>
-<li><h3>Clouds</h3><ul class="big"><li>Azure</li><li>AWS</li><li>Google Cloud</li></ul></li>
-</ul></div></section>
-
-<style>
 .proj{background:#fff;padding-block:clamp(56px,8vw,104px)}
 .proj .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:center}
 .proj h2{margin-bottom:clamp(32px,5vw,56px)}.proj h3{margin:0 0 10px}.proj p+h3{margin-top:36px}.proj p+p{margin-top:12px}.proj .wrap+.wrap{margin-top:clamp(56px,7vw,96px)}.proj .clip{max-width:none;filter:none}.proj p{max-width:48ch}
@@ -219,6 +275,14 @@ footer p{margin:14px 0 30px;font-size:19px}
 
 <script>
 {
+// Document finder demo, made-up data
+const D=[['Invoice','Group A','North site','May'],['Service report','Group A','North site','May'],['Invoice','Group A','Harbour site','June'],['Service report','Group B','Harbour site','June'],['Credit note','Group B','City site','May'],['Invoice','Group B','City site','June'],['Service report','Group A','City site','June'],['Invoice','Group B','North site','June']];
+const F=[0,1,2].map(i=>document.getElementById('f'+i)),zip=document.getElementById('zip'),said=document.getElementById('said');let hits=0;
+F.forEach((f,i)=>{f.innerHTML=['All',...new Set(D.map(d=>d[i+1]))].map(v=>`<option>${v}</option>`).join('');f.addEventListener('change',()=>find())});
+const find=()=>{const r=D.filter(d=>F.every((f,i)=>f.value==='All'||f.value===d[i+1]));hits=r.length;said.textContent='';
+document.getElementById('docs').innerHTML=r.map(d=>`<li><div>${d[0]}<br><span>${d[1]}, ${d[2]}</span></div><em>${d[3]}</em></li>`).join('')||'<li>No documents match. Try another filter.</li>';
+zip.disabled=!hits;zip.textContent=hits?`Download ${hits} as ZIP`:'Nothing to download'};
+zip.addEventListener('click',()=>{said.textContent=`Demo only. The real app would now save ${hits} PDF${hits>1?'s':''} in one ZIP.`});find();
 // Medals: choose a layer
 const tabs=[...document.querySelectorAll('.medal')],panels=[...document.querySelectorAll('.panel')];
 const pick=(n,focus)=>{tabs.forEach((t,i)=>{t.setAttribute('aria-selected',i===n);t.tabIndex=i===n?0:-1;panels[i].hidden=i!==n});if(focus)tabs[n].focus()};
