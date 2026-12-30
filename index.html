@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alvee Rahman, senior data engineer</title>
-<meta name="claude:search" content="Portfolio website for Alvee Rahman, a senior data engineer in Sydney. White and soft grey with blue accents. Opens on a drawing of sources, pipelines, models and apps, then four case studies with sample-data visuals, more projects, skills, ways of working, a career timeline, side projects and contact links.">
+<meta name="claude:search" content="Portfolio website for Alvee Rahman, a senior data engineer in Sydney. White and soft grey with blue accents. Opens on a drawing of sources, pipelines, models and apps, then five case studies, led by AI customer reporting, with sample-data visuals, more projects, skills, ways of working, a career timeline, side projects and contact links.">
 <meta name="description" content="Alvee Rahman turns messy operational data into reliable pipelines, trusted models and tools that business teams use themselves. Mostly on Databricks.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alvee09.github.io/">
@@ -60,6 +60,9 @@ h2+.case{margin-top:clamp(28px,4vw,48px)}.case dl{margin-top:22px;display:grid;g
 #docs{height:226px;overflow:auto}
 .zip{width:100%;min-height:48px;margin-top:12px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:600 16px Archivo,system-ui,sans-serif;cursor:pointer}.zip:hover{background:#0a37b8}.zip:disabled{background:#e3e7ee;color:var(--soft);cursor:default}
 #said{min-height:21px;margin-top:8px;color:var(--soft)}
+.rep fieldset{display:flex;flex-wrap:wrap;gap:0 18px;margin:0;padding:0;border:0}.rep legend{padding:0;font-weight:600;font-size:14px}.rep label{display:flex;align-items:center;gap:8px;min-height:44px}.rep input{width:20px;height:20px;margin:0;accent-color:var(--blue)}
+.rep>div{padding-block:12px;border-top:1px solid #14161a1a}.rep>div p{margin-top:4px}.rep .rows{margin-top:6px}.rep .rows li:first-child{border:0}.rep mark{background:#dfe8ff;color:inherit;padding:1px 4px;border-radius:4px}.rep mark.no{background:#ffe3b8}.rep .flag{font-weight:600;color:#7a4300}
+.rep:has(#r1:not(:checked)) .s1,.rep:has(#r2:not(:checked)) .s2,.rep:has(#r3:not(:checked)) .s3{display:none}
 .wait{display:grid;gap:12px}.wait li{display:grid;grid-template-columns:78px minmax(0,1fr) 26px;gap:10px;align-items:center}.wait i{display:block;height:24px;border-radius:4px;background:#b9c4d6}.wait li:last-child i{background:var(--blue)}.wait b{text-align:right}
 @media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.pick{grid-template-columns:minmax(0,1fr)}}
 
@@ -88,12 +91,24 @@ h2+.case{margin-top:clamp(28px,4vw,48px)}.case dl{margin-top:22px;display:grid;g
 <li><svg viewBox="0 0 240 150" aria-hidden="true"><g fill="none" stroke="#c3cddd" stroke-width="10"><path d="M70 40C140 20 160 45 240 45M120 80C170 95 190 75 240 75M80 118C150 140 170 105 240 105"/></g><g stroke="#8d99ab" stroke-width="2"><g transform="rotate(-14 50 45)"><path d="M26 12h36l14 14v52H26z" fill="#fff"/><path d="M36 38h28M36 48h30M36 58h18" stroke="#c3cddd" stroke-width="4"/></g><g transform="rotate(11 128 72)"><rect x="92" y="48" width="70" height="46" rx="4" fill="#fff"/><path d="M92 62h70M116 48v46M139 48v46M92 78h70"/></g><g transform="rotate(-6 60 115)"><rect x="34" y="94" width="54" height="42" rx="10" fill="#fff"/><circle cx="61" cy="115" r="9" fill="#1450f5" stroke="none"/><path d="M44 94l-6-12M78 94l6-12"/></g></g></svg><div><h2>Sources</h2><p>Dynamics 365, SharePoint, Genesys, devices and PDFs</p></div></li>
 <li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 45h240M0 75h240M0 105h240" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M0 45h240M0 75h240M0 105h240" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="88" y="20" width="64" height="110" rx="14" fill="#1450f5"/><path d="M109 45l8 8 14-16M109 75l8 8 14-16M109 105l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h2>Pipelines</h2><p>Incremental loads that are safe to run again</p></div></li>
 <li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 45h60M0 75h240M0 105h60" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M190 75h50" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="46" y="18" width="148" height="114" rx="8" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M47 26a7 7 0 0 1 7-7h132a7 7 0 0 1 7 7v15H47z" fill="#1450f5"/><path d="M60 58h30M106 58h30M152 58h28M60 78h30M106 78h30M152 78h28M60 98h30M106 98h30M152 98h28M60 118h30M106 118h30M152 118h28" stroke="#b4c0d2" stroke-width="6"/></svg><div><h2>Models</h2><p>dbt models that match and deduplicate records</p></div></li>
-<li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 75h60" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M0 75h50" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="40" y="10" width="190" height="130" rx="10" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M40 32h190" stroke="#8d99ab" stroke-width="2"/><g fill="#b4c0d2"><circle cx="54" cy="21" r="4"/><circle cx="67" cy="21" r="4"/><rect x="56" y="92" width="16" height="32"/><rect x="78" y="78" width="16" height="46"/><rect x="100" y="66" width="16" height="58"/></g><rect x="122" y="50" width="16" height="74" fill="#1450f5"/><rect x="154" y="50" width="62" height="20" rx="4" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M154 84h62" stroke="#d3dae5" stroke-width="6"/><rect x="154" y="98" width="62" height="26" rx="6" fill="#1450f5"/><path d="M170 111h30" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><div><h2>Apps</h2><p>Databricks Apps, live dashboards and Genie agents</p></div></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M0 75h60" stroke="#c3cddd" stroke-width="10"/><path class="run" d="M0 75h50" stroke="#1450f5" stroke-width="4" stroke-linecap="round"/><rect x="40" y="10" width="190" height="130" rx="10" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M40 32h190" stroke="#8d99ab" stroke-width="2"/><g fill="#b4c0d2"><circle cx="54" cy="21" r="4"/><circle cx="67" cy="21" r="4"/><rect x="56" y="92" width="16" height="32"/><rect x="78" y="78" width="16" height="46"/><rect x="100" y="66" width="16" height="58"/></g><rect x="122" y="50" width="16" height="74" fill="#1450f5"/><rect x="154" y="50" width="62" height="20" rx="4" fill="#fff" stroke="#8d99ab" stroke-width="2"/><path d="M154 84h62" stroke="#d3dae5" stroke-width="6"/><rect x="154" y="98" width="62" height="26" rx="6" fill="#1450f5"/><path d="M170 111h30" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><div><h2>Apps</h2><p>Databricks Apps, live dashboards, AI reports and Genie agents</p></div></li>
 </ol></div>
 </header>
 <main>
 <section class="sec" id="work"><div class="wrap">
 <h2>Case studies</h2>
+
+<article class="case"><div><h3>AI customer reporting for smart pest monitoring</h3><dl>
+<div><dt>Problem</dt><dd>The story of a customer’s month was spread across IoT sensor activity, work orders and technician reports.</dd></div>
+<div><dt>What I built</dt><dd>A Databricks app that writes a monthly customer report with AI. It brings those sources into one branded report with a plain-English summary, prioritised findings and recommendations.</dd></div>
+<div><dt>Result</dt><dd>Users choose what goes in the report, and the app flags any AI-written number that isn’t in the source data.</dd></div>
+<div><dt>Stack</dt><dd>Databricks Apps, Claude on Databricks, Python, SQL, dbt and Dataverse</dd></div></dl></div>
+<div class="shot"><div class="ui rep"><strong>Monthly report, sample site</strong>
+<fieldset><legend>Include</legend><label for="r1"><input type="checkbox" id="r1" checked>Summary</label><label for="r2"><input type="checkbox" id="r2" checked>Findings</label><label for="r3"><input type="checkbox" id="r3" checked>Recommendations</label></fieldset>
+<div class="s1"><b>Summary</b><p>Sensors recorded <mark>42 events</mark> this month, mostly near the loading dock. Technicians made <mark class="no">5 visits</mark>.</p><p class="flag">Check “5 visits”: this number isn’t in the source data.</p></div>
+<div class="s2"><b>Findings</b><ul class="rows"><li>Activity rising at the loading dock<em class="y">High</em></li><li>One sensor offline<em>Medium</em></li></ul></div>
+<div class="s3"><b>Recommendations</b><p>Seal the gap under the dock door, and replace the offline sensor at the next visit.</p></div>
+</div><small>Simplified demo with made-up data. Choose what to include.</small></div></article>
 
 <article class="case"><div><h3>Document ingestion at scale</h3><dl>
 <div><dt>Problem</dt><dd>Invoice and service report PDFs sat in Dynamics and SharePoint, and needed to be in Databricks.</dd></div>
@@ -124,7 +139,7 @@ h2+.case{margin-top:clamp(28px,4vw,48px)}.case dl{margin-top:22px;display:grid;g
 <h2>More projects</h2>
 <div class="two">
 <div><h3>Contact centre insights</h3><p>A Genesys pipeline and dashboard linking what callers first say to the detected intent, confidence, queue, skill and wrap-up outcome.</p><p class="fact"><b>Hourly</b>refresh on weekdays</p></div>
-<div><h3>Smart device data</h3><p>Ingestion and dbt models for IoT pest-monitoring devices, including matching devices to customer sites. I also contributed to a colleague’s customer reporting app.</p><p class="fact"><b>2.5B+</b>rows in the events table</p></div>
+<div><h3>Smart device data</h3><p>Ingestion and dbt models for IoT pest-monitoring devices, including matching devices to customer sites.</p><p class="fact"><b>2.5B+</b>rows in the events table</p></div>
 </div>
 <div class="also"><h3>Also worked on</h3><ul>
 <li>CRM account migration: field mapping, option sets and row-count reconciliation</li>
@@ -139,11 +154,12 @@ h2+.case{margin-top:clamp(28px,4vw,48px)}.case dl{margin-top:22px;display:grid;g
 <section class="sec" id="skills"><div class="wrap">
 <h2>What I do</h2>
 <ul class="kit">
+<li><h3>AI in products</h3><p>Claude on Databricks, AI-generated reports with number checks, Genie agents, and Claude Artifacts turned into apps</p></li>
 <li><h3>Data engineering</h3><p>Databricks, Python and PySpark, SQL, Delta, Unity Catalog, incremental loads and jobs</p></li>
 <li><h3>Analytics engineering</h3><p>dbt models across bronze, silver and gold, entity matching and deduplication</p></li>
 <li><h3>Integrations</h3><p>Dynamics 365 and Dataverse, SharePoint through Microsoft Graph, Genesys and IoT device data</p></li>
 <li><h3>Unstructured data</h3><p>Large-scale PDF ingestion, OCR and AI document parsing</p></li>
-<li><h3>Internal products</h3><p>Databricks Apps with Streamlit, live dashboards, Genie agents and Claude Artifacts turned into apps</p></li>
+<li><h3>Internal products</h3><p>Databricks Apps with Streamlit, and live dashboards</p></li>
 <li><h3>Finance and operations</h3><p>Invoicing, commissions, reconciliation, and Power BI logic rebuilt in SQL</p></li>
 <li><h3>Also used</h3><p>Microsoft Fabric, Azure Data Factory, Power BI, Tableau, QuickSight, Azure, AWS and Google Cloud</p></li>
 </ul></div></section>
