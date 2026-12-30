@@ -116,7 +116,7 @@ box-shadow:0 34px 44px -16px #14234f80,0 6px 10px #14234f40,inset 0 2px 2px #fff
 .line::after{background:var(--blue);transform:scaleY(var(--p));transform-origin:top}
 .line li{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(72px,9vw,128px);padding-bottom:clamp(44px,5vw,72px)}
 .line li:last-child{padding-bottom:0}
-.line li::before{content:"";position:absolute;z-index:1;left:50%;top:4px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--steel);box-shadow:0 0 0 7px #fff;transition:background .3s}
+.line li::before{content:"";box-sizing:border-box;position:absolute;z-index:1;left:50%;top:4px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--steel);box-shadow:0 0 0 7px #fff;transition:background .3s}
 .line li.on::before{background:var(--blue)}
 .line li.study::before{background:#fff;border:7px solid var(--steel);transition:border-color .3s}.line li.study.on::before{border-color:var(--blue)}
 .side{text-align:right}.line li:nth-child(even) .side{order:2;text-align:left}.line li:nth-child(even) .what{text-align:right}
