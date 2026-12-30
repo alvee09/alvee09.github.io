@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvee, senior data engineer</title>
+<meta name="claude:search" content="Portfolio website for Alvee, a senior data engineer in Sydney. Shows a sample record moving through bronze, silver and gold panels, then work, tools, side projects and contact links. White page with metal-coloured bands.">
+<meta name="description" content="Alvee is a senior data engineer in Sydney, building data platforms on Databricks, Microsoft Fabric and dbt.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1d1712;--bronze:#8a4b20;--silver:#cbd0d4;--gold:#f0bd2d;--soft:#5b524a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.02em}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-block:10px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+nav a:first-child{font-weight:800;font-size:20px;margin-right:auto}nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-block:32px 40px}
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.layer{padding:28px clamp(16px,3vw,44px) 36px;display:flex;flex-direction:column;gap:14px;min-height:350px}
+.layer h2{font-size:clamp(30px,4.4vw,56px)}
+.b{background:var(--bronze);color:#fff}.s{background:var(--silver)}.g{background:var(--gold)}
+.raw{font-size:16px;line-height:1.7;overflow-wrap:anywhere;margin-top:auto}
+.layer dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin-top:auto}
+.layer dt,.layer dd{padding-block:6px;border-top:1px solid #1d171244}.layer dd{font-weight:700;text-align:right}
+.bars{margin-top:auto;display:grid;gap:10px}.bars li{display:grid;grid-template-columns:70px minmax(0,1fr) 28px;gap:10px;align-items:center}
+.bars i{display:block;height:24px;background:var(--ink)}.bars b{text-align:right}
+.note{font-size:14px;color:var(--soft);padding-block:10px}
+@media(max-width:480px){nav{column-gap:14px}nav a{font-size:15px}nav a:first-child{font-size:18px}}
+@media(max-width:760px){.intro,.layers{grid-template-columns:minmax(0,1fr)}.layer{min-height:0}.intro{padding-block:16px 28px}}
+</style>
+<header class="wrap" id="top">
+<nav aria-label="Main"><a href="#top">Alvee</a><a href="#work">Work</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<div class="intro">
+<h1>I build the data platforms that turn raw records into reports people trust</h1>
+<p>I’m Alvee, a senior data engineer in Sydney. I lead a team of three at Flick Anticimex, working mostly in Databricks, Microsoft Fabric and dbt.</p>
+</div>
+</header>
+<main>
+<section class="layers" aria-label="One record moving through the bronze, silver and gold layers">
+<div class="layer b"><h2>Bronze</h2><p>Keep what the source sent, exactly as it arrived.</p><p class="raw">{"title": "  Road repair,sylhet ", "closes": "30/1/27", "value": "BDT 4,50,000", "dept": null}</p></div>
+<div class="layer s"><h2>Silver</h2><p>Clean it, type it and test it.</p><dl><dt>Title</dt><dd>Road repair</dd><dt>District</dt><dd>Sylhet</dd><dt>Closes</dt><dd>2027-01-30</dd><dt>Value (BDT)</dt><dd>450,000</dd></dl></div>
+<div class="layer g"><h2>Gold</h2><p>Answer the question: where are the open tenders?</p><ul class="bars"><li>Dhaka<i style="width:100%"></i><b>31</b></li><li>Sylhet<i style="width:39%"></i><b>12</b></li><li>Khulna<i style="width:29%"></i><b>9</b></li></ul></div>
+</section>
+<p class="wrap note">Sample data, showing the medallion pattern I work in.</p>
+
+<style>
+.sec{padding-block:clamp(48px,7vw,88px)}
+.jobs{margin-top:32px}.jobs li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:8px 56px;padding-block:24px;border-top:2px solid var(--ink)}
+.jobs p{max-width:66ch}
+@media(max-width:760px){.jobs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap sec" id="work">
+<h2>What I work on</h2>
+<ul class="jobs">
+<li><h3>Platform migrations</h3><p>I recently completed two moves onto Databricks: one from Microsoft Fabric, the other from a data warehouse on AWS.</p></li>
+<li><h3>Ingestion pipelines</h3><p>I build and maintain pipelines that bring in field service, contact centre, payments, service desk and document data. Dynamics 365 and Dataverse are the main sources.</p></li>
+<li><h3>Modelling for reporting</h3><p>I work across bronze, silver and gold layers that serve teams in Australia, New Zealand and the Nordics, and I oversee the Power BI reporting built on top.</p></li>
+<li><h3>Cost and capacity</h3><p>I look after Databricks and Fabric usage: watching what each workload costs and tuning the expensive ones.</p></li>
+<li><h3>Leading the team</h3><p>I lead three people and stay hands-on with the engineering. I’ve worked with stakeholders in Australia, New Zealand, the UK, Denmark, Sweden and Norway.</p></li>
+</ul>
+</section>
+
+<style>
+.tools{background:var(--silver)}
+.kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:32px}
+.kit li li{font-size:20px;font-weight:700;line-height:1.7}.kit h3{font-size:16px;font-weight:500;margin-bottom:6px}
+@media(max-width:900px){.kit{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.kit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="tools" id="tools"><div class="wrap sec">
+<h2>Tools I use</h2>
+<ul class="kit">
+<li><h3>Data platforms</h3><ul><li>Databricks</li><li>Unity Catalog</li><li>Microsoft Fabric</li></ul></li>
+<li><h3>Build and move data</h3><ul><li>SQL</li><li>dbt</li><li>Azure Data Factory</li></ul></li>
+<li><h3>Sources and reporting</h3><ul><li>Dynamics 365</li><li>Dataverse</li><li>Power BI</li></ul></li>
+<li><h3>Clouds</h3><ul><li>Azure</li><li>AWS</li><li>Google Cloud</li></ul></li>
+</ul></div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 72px;margin-top:32px}
+.proj h3{font-size:clamp(24px,3vw,34px);font-weight:800;margin-bottom:12px}.proj p{max-width:60ch}
+.proj div+div h3{font-size:24px}
+@media(max-width:760px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap sec" id="projects">
+<h2>Side projects</h2>
+<div class="proj">
+<div><h3><a href="https://bdtender.com">bdtender.com</a></h3><p>A tender notification portal for Bangladesh, which I run outside my day job.</p></div>
+<div><h3>Reading tenders from newspapers</h3><p>A pipeline that finds and extracts tender notices from e-paper pages, using OpenCV and Tesseract OCR.</p></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px}.links a{font-size:clamp(20px,2.6vw,28px);font-weight:700;min-height:44px;overflow-wrap:anywhere}
+</style>
+<footer id="contact"><div class="wrap sec">
+<h2>Get in touch</h2>
+<p style="margin-top:12px">LinkedIn is the best place to reach me.</p>
+<div class="links"><a href="https://www.linkedin.com/in/alvee09">linkedin.com/in/alvee09</a><a href="https://github.com/alvee09">github.com/alvee09</a></div>
+</div></footer>
+</body>
+</html>

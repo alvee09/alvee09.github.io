@@ -1,2 +1,3 @@
 # alvee09.github.io
-Personal website
+
+Personal portfolio site. The whole site is in `index.html`.
